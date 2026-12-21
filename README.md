@@ -37,6 +37,13 @@ This plugin audits **spec text** with a focused rule set. It is not the full
 ferrilint product, which audits built RPM/CPIO/ELF artifacts. The full tool is
 sold separately; this plugin is the in-chat first pass for packaging review.
 
+## Original package
+
+This plugin is the in-chat first pass. The original full product is
+[ferrilint](https://github.com/SimoesCTT/ferrilint) — the Rust RPM/spec/CPIO/ELF
+security auditor. Ready-to-use Linux build:
+[Buy on Payhip](https://payhip.com/b/UzBgk).
+
 ## Build from source
 
 ```
