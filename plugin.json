@@ -1,0 +1,38 @@
+{
+  "id": "com.simoesctt.ferrilint",
+  "name": "ferrilint",
+  "description": "Audit RPM spec files in-channel: permissions, scriptlets, hardening flags and packaging hygiene.",
+  "homepage_url": "https://github.com/SimoesCTT/ferrilint-mattermost-plugin",
+  "support_url": "https://github.com/SimoesCTT/ferrilint-mattermost-plugin/issues",
+  "icon_path": "assets/icon.svg",
+  "version": "0.1.0",
+  "min_server_version": "9.0.0",
+  "server": {
+    "executables": {
+      "linux-amd64": "server/plugin-linux-amd64",
+      "linux-arm64": "server/plugin-linux-arm64"
+    }
+  },
+  "settings_schema": {
+    "header": "ferrilint settings. Changes apply without restart.",
+    "footer": "By SimoesCTT. Support: amexsimoes@gmail.com",
+    "settings": [
+      {
+        "key": "EnableExternalBinary",
+        "display_name": "Enable external ferrilint binary",
+        "type": "bool",
+        "help_text": "Allow /ferrilint version to run the configured ferrilint binary (no shell, 5s timeout).",
+        "placeholder": "",
+        "default": false
+      },
+      {
+        "key": "FerrilintBinaryPath",
+        "display_name": "ferrilint binary path",
+        "type": "text",
+        "help_text": "Absolute path to the ferrilint binary on the Mattermost server host, e.g. /usr/local/bin/ferrilint.",
+        "placeholder": "",
+        "default": ""
+      }
+    ]
+  }
+}
